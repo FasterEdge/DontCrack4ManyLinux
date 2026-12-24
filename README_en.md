@@ -180,7 +180,7 @@
   dontcrack_log_lines 0
   # HELP dontcrack_info 版本/平台信息
   # TYPE dontcrack_info gauge
-  dontcrack_info{version="1.0.20261123",file_type="shell_script",process_path="/opt/.../childproc"} 1
+  dontcrack_info{version="1.0.20261224",file_type="shell_script",process_path="/opt/.../childproc"} 1
   ```
 
 > /startup
@@ -209,7 +209,7 @@
 - Example response:
      ```
 	{
-	"version": "1.0.20261123",
+	"version": "1.0.20261224",
 	"state": "stopped",
 	"info": "Process manager running normally",
 	"timestamp": "2026-08-25 15:28:04",
